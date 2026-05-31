@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.env.*
+*.sqlite3
+*.db
+.DS_Store
+.idea/
+.vscode/
+# Data & Model
+data/
+Models/
+tts_audio_output/
+log/
+*.pth
+*.json
+*.csv
