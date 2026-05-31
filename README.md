@@ -14,18 +14,17 @@ Antarmuka Pengguna: Dibangun dengan kerangka kerja Gradio guna memfasilitasi pen
 Plaintext
 voice_chatbot_project/
 ├── app/
-│   ├── main.py            # Routing dan endpoint utama FastAPI
-│   ├── llm.py             # Modul penghubung Google Gemini API
-│   ├── stt.py             # Pemrosesan STT via whisper.cpp
-│   ├── tts.py             # Pemrosesan TTS via Coqui
-│   ├── whisper.cpp/       # Direktori hasil clone repositori whisper
-│   └── coqui_utils/       # Konfigurasi dan berkas model Coqui TTS
-│
+│   ├── main.py         # Routing dan endpoint utama FastAPI
+│   ├── llm.py          # Modul penghubung Google Gemini API
+│   ├── stt.py          # Pemrosesan STT via whisper.cpp
+│   ├── tts.py          # Pemrosesan TTS via Coqui
+│   ├── coqui_utils/    # Konfigurasi & model Coqui TTS
+│   └── whisper.cpp/    # Hasil clone repositori whisper.cpp
 ├── gradio_app/
-│   └── app.py             # UI Interaktif frontend Gradio
-│
-├── .env                   # Variabel lingkungan (tempat menyimpan Gemini API Key)
-└── requirements.txt       # Kumpulan dependensi library Python
+│   └── app.py          # UI Interaktif Gradio
+├── .env                # Variabel lingkungan (API Key Gemini)
+├── requirements.txt    # Kumpulan dependensi Python
+└── ...
 📌 Catatan Teknis & Konfigurasi
 Format Audio: Seluruh pemrosesan input dan output audio difokuskan pada format .wav.
 
